@@ -54,6 +54,15 @@ Configuración → General.
   al volver a abrirlo recupera las que quedaron ocultas. Al reiniciarse (por una actualización, por
   ejemplo) cada ventana vuelve a su escritorio.
 
+## Privacidad
+
+**Ningún programa puede cambiarte de escritorio.** Si tienes el navegador con tu banco en el
+escritorio 2, estás en el 1 y pinchas un enlace en el correo, el enlace se abre en ese navegador,
+pero allí: Polydesk no se mueve y la ventana no llega a verse ni un instante (las ventanas ocultas
+son invisibles). Un aviso discreto te dice qué programa y qué escritorio, nunca el título de la
+ventana, y si lo pulsas vas tú. Todo se elige en Configuración → Privacidad, donde también se
+pueden difuminar las miniaturas de los demás escritorios.
+
 ## Atajos por defecto
 
 | Acción | Atajo |

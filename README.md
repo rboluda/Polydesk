@@ -54,6 +54,15 @@ Settings → General.
   abruptly, it recovers the hidden ones the next time it starts. When it restarts (for an update, for
   example) every window goes back to its desktop.
 
+## Privacy
+
+**No program can switch your desktop.** If your browser with your bank is on desktop 2, you are on
+desktop 1 and click a link in an email, the link opens in that browser, but over there: Polydesk
+does not move and the window never shows, not even for a moment (hidden windows are invisible). A
+discreet notice tells you which program and which desktop, never the window title, and if you
+click it you go there yourself. Everything is chosen in Settings → Privacy, where you can also
+blur the thumbnails of the other desktops.
+
 ## Default hotkeys
 
 | Action | Hotkey |
