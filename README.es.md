@@ -32,16 +32,18 @@ Configuración → General.
 ## Qué hace
 
 - Hasta 20 escritorios con nombre y fondo de pantalla propio.
-- **Miniaturas de los escritorios en la barra de tareas**, como el paginador de Dexpot: clic
-  para ir, rueda para el siguiente o el anterior, y vista ampliada al pasar el ratón.
+- **Miniaturas de los escritorios en la barra de tareas**, como el paginador de Dexpot, con
+  todos los monitores: clic para ir, rueda para el siguiente o el anterior, vista ampliada al
+  pasar el ratón, y **arrastra una ventana de una miniatura a otra** para enviarla a ese escritorio.
 - **Gestor visual** (`Alt+º`): todos los escritorios a pantalla completa; arrastra ventanas de
   uno a otro.
 - **Todas las ventanas** (`Alt+Mayús+º`): las ventanas de todos los escritorios en cuadrícula,
   con búsqueda por título.
 - **Reglas**: las ventanas de un programa (o con un título) van solas a un escritorio, o se
   muestran en todos.
-- **Menú de ventana** (clic central en la barra de título, o `Alt+Mayús+Espacio`): enviar a otro
-  escritorio, mostrar en todos, siempre encima y transparencia.
+- **Menú de ventana** (clic derecho o central en la barra de título, o `Alt+Mayús+Espacio`):
+  enviar a otro escritorio, mostrar en todos, siempre encima, transparencia, minimizar,
+  maximizar, cerrar y el menú propio del programa (también con Mayús + clic derecho).
 - Cambiar de escritorio llevando el ratón al borde de la pantalla, incluso arrastrando una
   ventana para llevarla contigo.
 - Transiciones (fundido o deslizamiento), iconos del escritorio ocultos en los escritorios que

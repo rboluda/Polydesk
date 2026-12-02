@@ -33,16 +33,18 @@ Settings → General.
 ## What it does
 
 - Up to 20 named desktops, each with its own wallpaper.
-- **Desktop thumbnails on the taskbar**, like the Dexpot pager: click to switch, mouse wheel for
-  next or previous, larger preview when hovering.
+- **Desktop thumbnails on the taskbar**, like the Dexpot pager, with all monitors: click to
+  switch, mouse wheel for next or previous, larger preview when hovering, and **drag a window
+  from one thumbnail to another** to send it to that desktop.
 - **Visual manager** (`Alt` + the key left of 1, which is `` ` `` on US keyboards): all desktops
   full screen; drag windows from one to another.
 - **All windows** (`Alt+Shift` + that same key): the windows of every desktop in a grid, with
   search by title.
 - **Rules**: windows of a program (or with a given title) go to a desktop automatically, or show
   on all of them.
-- **Window menu** (middle-click on the title bar, or `Alt+Shift+Space`): send to another desktop,
-  show on all desktops, always on top and transparency.
+- **Window menu** (right- or middle-click on the title bar, or `Alt+Shift+Space`): send to another
+  desktop, show on all desktops, always on top, transparency, minimize, maximize, close and the
+  program's own menu (also with Shift + right-click).
 - Switch desktops by moving the mouse to the screen edge, even while dragging a window to take it
   with you.
 - Transitions (fade or slide), desktop icons hidden on the desktops you choose, and mouse wheel
