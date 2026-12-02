@@ -63,6 +63,10 @@ discreet notice tells you which program and which desktop, never the window titl
 click it you go there yourself. Everything is chosen in Settings → Privacy, where you can also
 blur the thumbnails of the other desktops.
 
+If you open the program yourself (from the taskbar, Start, the desktop or File Explorer) and, instead
+of opening another window, it brings out the one it has on another desktop, Polydesk brings it to
+where you are. This can be changed too.
+
 ## Default hotkeys
 
 | Action | Hotkey |

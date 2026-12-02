@@ -63,6 +63,10 @@ son invisibles). Un aviso discreto te dice qué programa y qué escritorio, nunc
 ventana, y si lo pulsas vas tú. Todo se elige en Configuración → Privacidad, donde también se
 pueden difuminar las miniaturas de los demás escritorios.
 
+Si eres tú quien abre el programa (desde la barra de tareas, Inicio, el escritorio o el Explorador) y,
+en vez de abrir otra ventana, saca la que tiene en otro escritorio, Polydesk la trae a donde estás.
+También esto se puede cambiar.
+
 ## Atajos por defecto
 
 | Acción | Atajo |
