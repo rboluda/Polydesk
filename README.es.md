@@ -51,7 +51,8 @@ Configuración → General.
 - Atajos de teclado configurables, aviso en pantalla e icono en la bandeja con el número del
   escritorio.
 - **Ninguna ventana se pierde**: al salir se muestran todas, y si Polydesk se cerrara de golpe,
-  al volver a abrirlo recupera las que quedaron ocultas.
+  al volver a abrirlo recupera las que quedaron ocultas. Al reiniciarse (por una actualización, por
+  ejemplo) cada ventana vuelve a su escritorio.
 
 ## Atajos por defecto
 

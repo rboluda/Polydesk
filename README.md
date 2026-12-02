@@ -51,7 +51,8 @@ Settings → General.
   over the taskbar.
 - Configurable hotkeys, on-screen notice and a tray icon with the desktop number.
 - **No window gets lost**: all of them are shown when you exit, and if Polydesk ever closed
-  abruptly, it recovers the hidden ones the next time it starts.
+  abruptly, it recovers the hidden ones the next time it starts. When it restarts (for an update, for
+  example) every window goes back to its desktop.
 
 ## Default hotkeys
 
